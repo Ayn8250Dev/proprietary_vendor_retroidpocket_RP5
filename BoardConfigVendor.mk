@@ -19,6 +19,4 @@ AB_OTA_PARTITIONS += \
     multiimgoem \
     qupfw \
     tz \
-    uefisecapp \
-    xbl \
-    xbl_config
+    uefisecapp
